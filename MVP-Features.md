@@ -17,3 +17,5 @@
 ## Bonus
 * Search Bar 
 * User Profile
+* Profile Following
+
