@@ -52,7 +52,7 @@ _Acceptance Criteria_
 - the user's new review will be displayed as the first review container in the reviews container
 ### 3. As a user I want to be able to edit a review that the user has created
 _Acceptance Criteria_
-- - A user can click on a shoe image to be redirected to the shoe's details
+- A user can click on a shoe image to be redirected to the shoe's details
 - At the bottom of the of the page all the reviews for the shoe will be displayed
 - each review will be displayed with the username who created the review, comments , and review rating
 - If a review belongs to the user a 'edit' link/button will be displayed next to the review
@@ -66,3 +66,31 @@ _Acceptance Criteria_
 - each review will be displayed with the username who created the review, comments , and review rating
 - If a review belongs to the user a 'delete' link/button will be displayed next to the review
 - After the user clicks the delete button the review will be erased without a refresh of the page
+# Shopping Cart
+### 1. As a user I want to be able to see all the shoes I have added to the shopping cart
+- A user can click on the shopping cart link/button in the top right of the nav bar
+- After the button has been clicked the user can view all the shoes the user has added to the cart
+- Each item in the cart will be displayed with their image, title, and price and remove button
+- At the bottom of the shopping cart container a total price and 'purchase' button will be displayed
+- After the user clicks the 'purchase' button the cart then will be empty 
+- All shoes inside the cart will be removed from the products page after purchased
+### 2. As a user I want to be able to remove shoes I wish to not purchase 
+_Acceptance Criteria_
+- A user can click on the shopping cart link/button in the top right of the nav bar
+- After the button has been clicked the user can view all the shoes the user has added to the cart
+- Each item in the cart will be displayed with their image, title, and price
+- A remove button will be displayed next to each item inside the shopping cart
+- After the user clicks the remove button the shoe that was specified to be removed will be removed from the shopping cart
+- The total price will then be adjusted to the correct price after a item has been removed
+### 3. As a user I want to be able to add new items to my shopping cart
+- A user can click on the shopping cart link/button in the top right of the nav bar
+- After the button has been clicked the user can view all the shoes the user has added to the cart
+- Each item in the cart will be displayed with their image, title, price , and a remove button
+- After a user clicks on the add to cart button from the shoe's details page
+- The newly added shoe will then be rendered inside the shopping cart
+- The total price will then be updated 
+
+
+
+
+
