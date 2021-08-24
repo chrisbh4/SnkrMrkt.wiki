@@ -1,0 +1,44 @@
+# User-facing routes
+
+
+## `/login`
+
+This page displays a login form
+
+* `GET /users/login`
+* `POST /users/login`
+* `GET /users/signup`       Reroutes to sign up form 
+
+
+## `/signup`
+
+This page displays a signup form.
+
+* `GET /users/signup`
+* `POST /users/signup`
+* `GET /users/login`         Reroutes to log in form 
+                       
+
+## `/` 
+
+This page displays the user's shoes and the shoes available for purchase 
+
+* `GET /`
+* `GET /products/id`
+* `GET /users/id`
+
+
+## `/users/id`
+
+this page displays a user information and their shoe listings, if the user logged in is the same as the page. CRUD options also appear.
+
+* `GET /products/id`        takes you directly to the shoe details page
+* `GET /products/id`         recent reviews are displayed here. takes you to the page of another user if clicked on
+* `GET /`           go to the home page
+
+## `/products/id`
+
+this page displays the shoe details. if the shoe belongs to the user logged in, CRUD options appear. Other users and not-logged in users can view the produce but only a logged in user can purchase
+
+* `GET /users/id`          can go to another user page from the reviews section, or from the seller of the produce
+* `GET /`          go to the home page
