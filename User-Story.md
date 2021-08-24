@@ -34,8 +34,35 @@ _Acceptance Criteria_
 - After the user clicks the 'delete' link/button a message is displayed saying 'Shoe Listing has been removed'
 - The user is redirected towards the home page displaying all the shoe listings
 
-
-
-
-
-
+# Review (CRUD)
+### 1. As a logged in user I want to be able to view all the reviews for a shoe
+_Acceptance Criteria_
+- A user can click on a shoe image to be redirected to the shoe's details
+- At the bottom of the of the page all the reviews for the shoe will be displayed
+- each review will be displayed with the username who created the review, comments , and review rating
+- a link/button will be displayed on top of the reviews container to create a new review for that specified shoe (Only for logged in Users)
+### 2. As a user I want to be able to create a new review for a shoe
+_Acceptance Criteria_
+- A logged in user can click on a shoe image to be redirected to the shoe's details
+- At the bottom of the of the page all the reviews for the shoe will be displayed
+- each review will be displayed with the username who created the review, comments ,and review rating
+- a link/button will be displayed on top of the reviews container to create a new review for that specified shoe (Only for logged in 
+- After the review form has been filled with its comment and rating, the user clicks on the submit button, the user has now created a new review
+- the user is redirected back to the specified shoe's details page
+- the user's new review will be displayed as the first review container in the reviews container
+### 3. As a user I want to be able to edit a review that the user has created
+_Acceptance Criteria_
+- - A user can click on a shoe image to be redirected to the shoe's details
+- At the bottom of the of the page all the reviews for the shoe will be displayed
+- each review will be displayed with the username who created the review, comments , and review rating
+- If a review belongs to the user a 'edit' link/button will be displayed next to the review
+- The user is redirected to a edit review form with its review data already filled inside the form and a submit button at the bottom of the form
+- After the user has inputed the new data for the review ( comment & rating ) and clicked the submit button
+- The user is redirected towards the specified shoe's details with the updated review in the review's container
+### 4. As a user I want to be able to delete a review that the user has created
+_Acceptance Criteria_
+- A user can click on a shoe image to be redirected to the shoe's details
+- At the bottom of the of the page all the reviews for the shoe will be displayed
+- each review will be displayed with the username who created the review, comments , and review rating
+- If a review belongs to the user a 'delete' link/button will be displayed next to the review
+- After the user clicks the delete button the review will be erased without a refresh of the page
