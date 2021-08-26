@@ -16,6 +16,7 @@
 |    title    |   string  | not null |
 |   shoeSize  |  integer  | not null |
 |    price    |  decimal  | not null |
+| image | text | null
 |  updatedAt |    date   | not null |
 |  createdAt |    date   | not null |
 * SellerId references User.Id
