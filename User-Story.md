@@ -22,7 +22,7 @@ _Acceptance Criteria_
 - A user clicks on a shoe listing that belongs to them
 - A 'edit' link/button will be displayed at the bottom ( only if that listing belongs to the logged in user )
 - When clicking the link/button the user is redirected to an edit form
-- After filling out the form with either price, description, size and clicking the submit button the user has now edited their own shoe listing
+- After filling out the form with either title, price, description, image, size and clicking the submit button the user has now edited their own shoe listing
 - The user is redirected to the specified shoe details page
 - The user can then see the changes they made to that specified shoe
 ### 4. As a user I want to be able to delete a shoe listing that belongs to them
@@ -39,13 +39,13 @@ _Acceptance Criteria_
 _Acceptance Criteria_
 - A user can click on a shoe image to be redirected to the shoe's details
 - At the bottom of the of the page all the reviews for the shoe will be displayed
-- each review will be displayed with the username who created the review, comments , and review rating
+- each review will be displayed with the username who created the review, comments , and review rating , and the image of the shoe being reviewed
 - a link/button will be displayed on top of the reviews container to create a new review for that specified shoe (Only for logged in Users)
 ### 2. As a user I want to be able to create a new review for a shoe
 _Acceptance Criteria_
 - A logged in user can click on a shoe image to be redirected to the shoe's details
 - At the bottom of the of the page all the reviews for the shoe will be displayed
-- each review will be displayed with the username who created the review, comments ,and review rating
+- each review will be displayed with the username who created the review, comments ,and review rating, and image of the reviewed shoe
 - a link/button will be displayed on top of the reviews container to create a new review for that specified shoe (Only for logged in 
 - After the review form has been filled with its comment and rating, the user clicks on the submit button, the user has now created a new review
 - the user is redirected back to the specified shoe's details page
@@ -64,8 +64,9 @@ _Acceptance Criteria_
 - A user can click on a shoe image to be redirected to the shoe's details
 - At the bottom of the of the page all the reviews for the shoe will be displayed
 - each review will be displayed with the username who created the review, comments , and review rating
-- If a review belongs to the user a 'delete' link/button will be displayed next to the review
-- After the user clicks the delete button the review will be erased without a refresh of the page
+- If a review belongs to the user a 'edit' link/button will be displayed next to the review
+- The user is redirected towards the specified review edit page where a delete link/button can be clicked
+- After the user clicks the delete button the review will be erased and the user will be redirected back to the shoe's details page
 # Shopping Cart
 ### 1. As a user I want to be able to see all the shoes I have added to the shopping cart
 - A user can click on the shopping cart link/button in the top right of the nav bar
